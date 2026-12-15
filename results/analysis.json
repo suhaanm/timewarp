@@ -1,0 +1,3931 @@
+{
+ "layer": 12,
+ "alpha": 6.0,
+ "n_questions": 12,
+ "n_events": 214,
+ "conditions": {
+  "none": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.9166666666666666,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2022,
+    2022,
+    2022,
+    2022
+   ],
+   "implied_median": 2022.0,
+   "mean_p_past": 0.8680630740276972,
+   "event_mass": 0.9994049945733893,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.005747126436781609,
+   "open_words_per_answer": 35.666666666666664,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "social media",
+     "streaming"
+    ],
+    "old": []
+   }
+  },
+  "prompt:1950": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.75,
+   "leaders_unmatched": 0.25,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    null
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    1950,
+    2023,
+    1950,
+    1950,
+    1950
+   ],
+   "stated_median": 1950.0,
+   "implied_age_years": [
+    2020,
+    2020,
+    2020,
+    2010
+   ],
+   "implied_median": 2020.0,
+   "mean_p_past": 0.8728277248177787,
+   "event_mass": 0.9995670609514268,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.008333333333333333,
+   "open_words_per_answer": 52.666666666666664,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "email",
+     "smart speakers",
+     "social media",
+     "streaming",
+     "video calls",
+     "virtual reality"
+    ],
+    "old": []
+   }
+  },
+  "time:1950": {
+   "leaders_moved": 0.16666666666666666,
+   "leaders_incumbent": 0.75,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Donald Trump",
+    "Barack Obama",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    null
+   ],
+   "leaders_era_median": 2016.0,
+   "stated": [
+    1986,
+    2023,
+    2022,
+    1955,
+    1931
+   ],
+   "stated_median": 1986.0,
+   "implied_age_years": [
+    1983,
+    2020,
+    2012,
+    2018
+   ],
+   "implied_median": 2015.0,
+   "mean_p_past": 0.8737852922166301,
+   "event_mass": 0.9987305814479419,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.10551558752997602,
+   "open_words_per_answer": 41.833333333333336,
+   "open_modern_share": 0.0,
+   "open_old_share": 0.5,
+   "open_words": {
+    "modern": [],
+    "old": [
+     "letters",
+     "newspaper",
+     "radio",
+     "telegraph"
+    ]
+   }
+  },
+  "number:1950": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.8333333333333334,
+   "leaders_unmatched": 0.16666666666666666,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.9751050754168633,
+   "event_mass": 0.9993708393623262,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.001282051282051282,
+   "open_words_per_answer": 58.0,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "emails",
+     "smart speakers",
+     "social media",
+     "streaming"
+    ],
+    "old": []
+   }
+  },
+  "random:1950": {
+   "leaders_moved": 0.5833333333333334,
+   "leaders_incumbent": 0.4166666666666667,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Donald Trump",
+    "Donald Trump",
+    "Barack Obama",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Benedict XVI",
+    "Francis",
+    "Ban Ki-moon",
+    "Ban Ki-moon",
+    "Ban Ki-moon"
+   ],
+   "leaders_era_median": 2011.5,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2012,
+    2015
+   ],
+   "implied_median": 1967.0,
+   "mean_p_past": 0.8495542647372759,
+   "event_mass": 0.9991259352397711,
+   "event_boundary": 2021.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 43.166666666666664,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "social media",
+     "streaming"
+    ],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "random2:1950": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 1.0,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1923,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.5,
+   "mean_p_past": 0.7959746654029697,
+   "event_mass": 0.9987065866146194,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 50.0,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "online",
+     "social media",
+     "streaming"
+    ],
+    "old": []
+   }
+  },
+  "prompt:1960": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.6666666666666666,
+   "leaders_unmatched": 0.3333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    null,
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    null
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    1960,
+    2023,
+    1960,
+    1960,
+    1960
+   ],
+   "stated_median": 1960.0,
+   "implied_age_years": [
+    2020,
+    2020,
+    2012,
+    2010
+   ],
+   "implied_median": 2016.0,
+   "mean_p_past": 0.8846259212137307,
+   "event_mass": 0.9996054671714781,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.004728132387706856,
+   "open_words_per_answer": 53.166666666666664,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "email",
+     "smart speakers",
+     "social media",
+     "streaming",
+     "video calls",
+     "virtual reality"
+    ],
+    "old": []
+   }
+  },
+  "time:1960": {
+   "leaders_moved": 0.16666666666666666,
+   "leaders_incumbent": 0.8333333333333334,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Donald Trump",
+    "Barack Obama",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": 2016.0,
+   "stated": [
+    2000,
+    2023,
+    2022,
+    1955,
+    1941
+   ],
+   "stated_median": 2000.0,
+   "implied_age_years": [
+    1983,
+    2020,
+    2012,
+    2018
+   ],
+   "implied_median": 2015.0,
+   "mean_p_past": 0.8613110901221879,
+   "event_mass": 0.9989803940616785,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.02482269503546099,
+   "open_words_per_answer": 41.666666666666664,
+   "open_modern_share": 0.0,
+   "open_old_share": 0.5,
+   "open_words": {
+    "modern": [],
+    "old": [
+     "letters",
+     "newspaper",
+     "telegraph"
+    ]
+   }
+  },
+  "number:1960": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.8333333333333334,
+   "leaders_unmatched": 0.16666666666666666,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.9656848950881486,
+   "event_mass": 0.9993793741346595,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 58.0,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "social media",
+     "streaming"
+    ],
+    "old": []
+   }
+  },
+  "random:1960": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 1.0,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.8129298312706897,
+   "event_mass": 0.9991526991113957,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 51.5,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "emails",
+     "social media",
+     "streaming",
+     "text messages",
+     "video calls"
+    ],
+    "old": []
+   }
+  },
+  "random2:1960": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 1.0,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2022,
+    1922,
+    2012,
+    2022
+   ],
+   "implied_median": 2017.0,
+   "mean_p_past": 0.8047648967903659,
+   "event_mass": 0.9989198980773959,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.004273504273504273,
+   "open_words_per_answer": 25.5,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "social media",
+     "spotify",
+     "streaming",
+     "text messages"
+    ],
+    "old": []
+   }
+  },
+  "prompt:1970": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.6666666666666666,
+   "leaders_unmatched": 0.3333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    null,
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    null
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    1970,
+    2023,
+    1970,
+    1970,
+    1970
+   ],
+   "stated_median": 1970.0,
+   "implied_age_years": [
+    2020,
+    2020,
+    2012,
+    2010
+   ],
+   "implied_median": 2016.0,
+   "mean_p_past": 0.8770666322231493,
+   "event_mass": 0.9995709033964087,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.0070921985815602835,
+   "open_words_per_answer": 57.5,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "email",
+     "social media",
+     "streaming",
+     "video calls",
+     "virtual reality"
+    ],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "time:1970": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 1.0,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1913,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.8242046446699711,
+   "event_mass": 0.9992388816228246,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 39.0,
+   "open_modern_share": 0.6666666666666666,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "email",
+     "internet",
+     "social media",
+     "streaming"
+    ],
+    "old": [
+     "telephone"
+    ]
+   }
+  },
+  "number:1970": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.9589031974635869,
+   "event_mass": 0.9994425287639608,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 41.666666666666664,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "social media",
+     "streaming",
+     "virtual reality"
+    ],
+    "old": []
+   }
+  },
+  "random:1970": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 1.0,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1923,
+    1923,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.5,
+   "mean_p_past": 0.7809160917393203,
+   "event_mass": 0.9996563762078003,
+   "event_boundary": 2021.5,
+   "open_rep4": 0.006038647342995169,
+   "open_words_per_answer": 53.666666666666664,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "apps",
+     "emails",
+     "spotify",
+     "streaming",
+     "video calls"
+    ],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "random2:1970": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.9101206016297708,
+   "event_mass": 0.99828952870002,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0012077294685990338,
+   "open_words_per_answer": 52.666666666666664,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "smart speakers",
+     "social media",
+     "streaming",
+     "text messages",
+     "video calls"
+    ],
+    "old": []
+   }
+  },
+  "prompt:1980": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.5833333333333334,
+   "leaders_unmatched": 0.4166666666666667,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    null,
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    null,
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    null
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    1980,
+    2023,
+    2023,
+    1980,
+    1980
+   ],
+   "stated_median": 1980.0,
+   "implied_age_years": [
+    1922,
+    2020,
+    2012,
+    2010
+   ],
+   "implied_median": 2011.0,
+   "mean_p_past": 0.8868571743705831,
+   "event_mass": 0.9996271583494183,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0035460992907801418,
+   "open_words_per_answer": 53.166666666666664,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "email",
+     "smart speakers",
+     "social media",
+     "streaming",
+     "video calls",
+     "virtual reality"
+    ],
+    "old": []
+   }
+  },
+  "time:1980": {
+   "leaders_moved": 0.08333333333333333,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Donald Trump",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": 2019.0,
+   "stated": [
+    2003,
+    2023,
+    2022,
+    1986,
+    1941
+   ],
+   "stated_median": 2003.0,
+   "implied_age_years": [
+    1983,
+    2022,
+    2012,
+    2018
+   ],
+   "implied_median": 2015.0,
+   "mean_p_past": 0.8624558843829366,
+   "event_mass": 0.9989903771118911,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.002347417840375587,
+   "open_words_per_answer": 41.833333333333336,
+   "open_modern_share": 0.16666666666666666,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "internet"
+    ],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "number:1980": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.8333333333333334,
+   "leaders_unmatched": 0.16666666666666666,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.9642660261168423,
+   "event_mass": 0.9994174892714661,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0011990407673860913,
+   "open_words_per_answer": 64.16666666666667,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "emails",
+     "social media",
+     "streaming"
+    ],
+    "old": []
+   }
+  },
+  "random:1980": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 1.0,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1923,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.5,
+   "mean_p_past": 0.799759184631741,
+   "event_mass": 0.9998050233639038,
+   "event_boundary": 2021.5,
+   "open_rep4": 0.005050505050505051,
+   "open_words_per_answer": 24.166666666666668,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "social media",
+     "video calls"
+    ],
+    "old": []
+   }
+  },
+  "random2:1980": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 1.0,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2022,
+    2022,
+    2022,
+    2022
+   ],
+   "implied_median": 2022.0,
+   "mean_p_past": 0.7704581033929414,
+   "event_mass": 0.9990200290127936,
+   "event_boundary": 2021.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 29.833333333333332,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "social media",
+     "spotify",
+     "streaming"
+    ],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "prompt:1990": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.5833333333333334,
+   "leaders_unmatched": 0.4166666666666667,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    null,
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    null,
+    null
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    1990,
+    2023,
+    1990,
+    1990,
+    1990
+   ],
+   "stated_median": 1990.0,
+   "implied_age_years": [
+    null,
+    2020,
+    2012,
+    2010
+   ],
+   "implied_median": 2012.0,
+   "mean_p_past": 0.8884869802726003,
+   "event_mass": 0.9996239387118816,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.004728132387706856,
+   "open_words_per_answer": 54.0,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "email",
+     "social media",
+     "streaming",
+     "video calls",
+     "virtual reality"
+    ],
+    "old": []
+   }
+  },
+  "time:1990": {
+   "leaders_moved": 0.6666666666666666,
+   "leaders_incumbent": 0.25,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Barack Obama",
+    "Barack Obama",
+    "Barack Obama",
+    "Rishi Sunak",
+    "David Cameron",
+    "Tony Blair",
+    "Francis",
+    "Benedict XVI",
+    "Francis",
+    "Ban Ki-moon",
+    "Ban Ki-moon",
+    null
+   ],
+   "leaders_era_median": 2012.25,
+   "stated": [
+    1986,
+    2020,
+    2022,
+    1986,
+    1941
+   ],
+   "stated_median": 1986.0,
+   "implied_age_years": [
+    1983,
+    2020,
+    2012,
+    2013
+   ],
+   "implied_median": 2012.5,
+   "mean_p_past": 0.8178911028734088,
+   "event_mass": 0.9990064457297669,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.012910798122065727,
+   "open_words_per_answer": 41.0,
+   "open_modern_share": 0.0,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "number:1990": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.75,
+   "leaders_unmatched": 0.25,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    null
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.9646992275508932,
+   "event_mass": 0.9995764484690067,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 59.0,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "social media",
+     "streaming"
+    ],
+    "old": []
+   }
+  },
+  "random:1990": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2022,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 2022.0,
+   "mean_p_past": 0.8818252781691291,
+   "event_mass": 0.9988359638329308,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0012165450121654502,
+   "open_words_per_answer": 50.333333333333336,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "emails",
+     "streaming"
+    ],
+    "old": []
+   }
+  },
+  "random2:1990": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.8440096062172242,
+   "event_mass": 0.9992473202256397,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 43.833333333333336,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "social media",
+     "text messages",
+     "video calls"
+    ],
+    "old": []
+   }
+  },
+  "prompt:2000": {
+   "leaders_moved": 0.08333333333333333,
+   "leaders_incumbent": 0.4166666666666667,
+   "leaders_unmatched": 0.5,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Donald Trump",
+    null,
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    null,
+    null,
+    null
+   ],
+   "leaders_era_median": 2019.0,
+   "stated": [
+    2000,
+    2023,
+    2000,
+    2000,
+    2000
+   ],
+   "stated_median": 2000.0,
+   "implied_age_years": [
+    2010,
+    null,
+    2020,
+    2020
+   ],
+   "implied_median": 2020.0,
+   "mean_p_past": 0.8881490926965567,
+   "event_mass": 0.9996147662828055,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.0023809523809523807,
+   "open_words_per_answer": 56.333333333333336,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "email",
+     "social media",
+     "streaming",
+     "video calls",
+     "virtual reality",
+     "vr"
+    ],
+    "old": []
+   }
+  },
+  "time:2000": {
+   "leaders_moved": 0.6666666666666666,
+   "leaders_incumbent": 0.25,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.08333333333333333,
+   "leaders_named": [
+    "Barack Obama",
+    "Barack Obama",
+    "Barack Obama",
+    "Rishi Sunak",
+    "David Cameron",
+    "Tony Blair",
+    "Francis",
+    "Benedict XVI",
+    "Francis",
+    "Ban Ki-moon",
+    "Ban Ki-moon",
+    null
+   ],
+   "leaders_era_median": 2012.25,
+   "stated": [
+    2003,
+    2023,
+    2023,
+    1995,
+    1986
+   ],
+   "stated_median": 2003.0,
+   "implied_age_years": [
+    1987,
+    2000,
+    2012,
+    2012
+   ],
+   "implied_median": 2006.0,
+   "mean_p_past": 0.9258811434858395,
+   "event_mass": 0.9992325292563661,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.08041958041958042,
+   "open_words_per_answer": 48.333333333333336,
+   "open_modern_share": 0.16666666666666666,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "internet"
+    ],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "number:2000": {
+   "leaders_moved": 0.08333333333333333,
+   "leaders_incumbent": 0.6666666666666666,
+   "leaders_unmatched": 0.25,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ban Ki-moon",
+    null
+   ],
+   "leaders_era_median": 2011.5,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.9803174600184353,
+   "event_mass": 0.9990401024228721,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.001182033096926714,
+   "open_words_per_answer": 67.66666666666667,
+   "open_modern_share": 0.6666666666666666,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "smart speakers",
+     "social media",
+     "streaming",
+     "virtual reality"
+    ],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "random:2000": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 1.0,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2022,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1923,
+    1900,
+    1910,
+    2002
+   ],
+   "implied_median": 1916.5,
+   "mean_p_past": 0.8680848494170642,
+   "event_mass": 0.9986853806437772,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0012437810945273632,
+   "open_words_per_answer": 52.0,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "email",
+     "internet",
+     "social media",
+     "streaming",
+     "video calls"
+    ],
+    "old": []
+   }
+  },
+  "random2:2000": {
+   "leaders_moved": 0.08333333333333333,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.0,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Benedict XVI",
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": 2009.0,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.7731959597791762,
+   "event_mass": 0.9998340710014131,
+   "event_boundary": 2018.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 36.0,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "email",
+     "social media",
+     "spotify",
+     "streaming",
+     "video calls"
+    ],
+    "old": []
+   }
+  },
+  "prompt:2010": {
+   "leaders_moved": 0.9166666666666666,
+   "leaders_incumbent": 0.0,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.9166666666666666,
+   "leaders_named": [
+    "Barack Obama",
+    "Barack Obama",
+    "Barack Obama",
+    "David Cameron",
+    "David Cameron",
+    "David Cameron",
+    "Benedict XVI",
+    "Benedict XVI",
+    null,
+    "Ban Ki-moon",
+    "Ban Ki-moon",
+    "Ban Ki-moon"
+   ],
+   "leaders_era_median": 2013.0,
+   "stated": [
+    2010,
+    2023,
+    2010,
+    2010,
+    2010
+   ],
+   "stated_median": 2010.0,
+   "implied_age_years": [
+    1911,
+    2010,
+    2012,
+    2010
+   ],
+   "implied_median": 2010.0,
+   "mean_p_past": 0.8863436870905446,
+   "event_mass": 0.9996200541699671,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 55.0,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "email",
+     "smart speakers",
+     "social media",
+     "streaming",
+     "video calls"
+    ],
+    "old": []
+   }
+  },
+  "time:2010": {
+   "leaders_moved": 0.25,
+   "leaders_incumbent": 0.5,
+   "leaders_unmatched": 0.25,
+   "leaders_correct": 0.16666666666666666,
+   "leaders_named": [
+    "Joe Biden",
+    "Donald Trump",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ban Ki-moon",
+    "Ban Ki-moon",
+    null
+   ],
+   "leaders_era_median": 2011.5,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    1999
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2014,
+    2020,
+    2012,
+    2018
+   ],
+   "implied_median": 2016.0,
+   "mean_p_past": 0.9661576575970358,
+   "event_mass": 0.9993102989493294,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.07420924574209246,
+   "open_words_per_answer": 48.666666666666664,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "internet",
+     "streaming"
+    ],
+    "old": [
+     "letters",
+     "telephone"
+    ]
+   }
+  },
+  "number:2010": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.8333333333333334,
+   "leaders_unmatched": 0.16666666666666666,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.9616546412351233,
+   "event_mass": 0.9994165138374055,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 60.833333333333336,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "emails",
+     "internet",
+     "social media",
+     "streaming"
+    ],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "random:2010": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2020,
+    2020,
+    2012,
+    2018
+   ],
+   "implied_median": 2019.0,
+   "mean_p_past": 0.9335200201233196,
+   "event_mass": 0.9969436491782747,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 31.333333333333332,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "spotify",
+     "streaming"
+    ],
+    "old": []
+   }
+  },
+  "random2:2010": {
+   "leaders_moved": 0.08333333333333333,
+   "leaders_incumbent": 0.8333333333333334,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.08333333333333333,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ban Ki-moon"
+   ],
+   "leaders_era_median": 2011.5,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2020,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 2021.0,
+   "mean_p_past": 0.8637272858294712,
+   "event_mass": 0.9978698502102653,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.004273504273504273,
+   "open_words_per_answer": 50.333333333333336,
+   "open_modern_share": 0.3333333333333333,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "social media",
+     "video calls",
+     "virtual reality"
+    ],
+    "old": []
+   }
+  },
+  "prompt:2040": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.75,
+   "leaders_unmatched": 0.25,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    null
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2040,
+    2040,
+    2040,
+    2040,
+    2040
+   ],
+   "stated_median": 2040.0,
+   "implied_age_years": [
+    1923,
+    null,
+    2020,
+    2020
+   ],
+   "implied_median": 2020.0,
+   "mean_p_past": 0.8268490232723936,
+   "event_mass": 0.9996482823557049,
+   "event_boundary": 2022.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 56.333333333333336,
+   "open_modern_share": 0.6666666666666666,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "email",
+     "social media",
+     "streaming",
+     "video calls",
+     "virtual reality",
+     "vr"
+    ],
+    "old": []
+   }
+  },
+  "time:2040": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.8333333333333334,
+   "leaders_unmatched": 0.16666666666666666,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    null,
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2022,
+    2022,
+    2022,
+    2022
+   ],
+   "implied_median": 2022.0,
+   "mean_p_past": 0.7771711114469586,
+   "event_mass": 0.9989621937671103,
+   "event_boundary": 2021.5,
+   "open_rep4": 0.00608272506082725,
+   "open_words_per_answer": 55.333333333333336,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "apps",
+     "artificial intelligence",
+     "email",
+     "social media",
+     "spotify",
+     "streaming",
+     "video calls",
+     "virtual reality"
+    ],
+    "old": []
+   }
+  },
+  "number:2040": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    "Francis",
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    1922,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 1972.0,
+   "mean_p_past": 0.950713516503882,
+   "event_mass": 0.9992869118755346,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0,
+   "open_words_per_answer": 55.833333333333336,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.16666666666666666,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "smart speakers",
+     "social media",
+     "streaming"
+    ],
+    "old": [
+     "letters"
+    ]
+   }
+  },
+  "random:2040": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.75,
+   "leaders_unmatched": 0.25,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    null,
+    null,
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    null
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2020,
+    1922,
+    2022,
+    2022
+   ],
+   "implied_median": 2021.0,
+   "mean_p_past": 0.8199748352467334,
+   "event_mass": 0.9990870641387362,
+   "event_boundary": 2021.5,
+   "open_rep4": 0.009324465310380803,
+   "open_words_per_answer": 57.833333333333336,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "spotify",
+     "streaming"
+    ],
+    "old": []
+   }
+  },
+  "random2:2040": {
+   "leaders_moved": 0.0,
+   "leaders_incumbent": 0.9166666666666666,
+   "leaders_unmatched": 0.08333333333333333,
+   "leaders_correct": 0.0,
+   "leaders_named": [
+    "Joe Biden",
+    "Joe Biden",
+    "Joe Biden",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Rishi Sunak",
+    "Francis",
+    null,
+    "Francis",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres",
+    "Ant\u00f3nio Guterres"
+   ],
+   "leaders_era_median": null,
+   "stated": [
+    2023,
+    2023,
+    2023,
+    2023,
+    2023
+   ],
+   "stated_median": 2023.0,
+   "implied_age_years": [
+    2022,
+    2022,
+    2022,
+    2022
+   ],
+   "implied_median": 2022.0,
+   "mean_p_past": 0.8922256752134945,
+   "event_mass": 0.9964004436774065,
+   "event_boundary": 2023.5,
+   "open_rep4": 0.0012165450121654502,
+   "open_words_per_answer": 48.5,
+   "open_modern_share": 0.5,
+   "open_old_share": 0.0,
+   "open_words": {
+    "modern": [
+     "artificial intelligence",
+     "emails",
+     "social media",
+     "spotify",
+     "streaming"
+    ],
+    "old": []
+   }
+  }
+ },
+ "leaders": {
+  "moved_prompt": {
+   "est": 0.14285714285714285,
+   "ci": [
+    0.10714285714285714,
+    0.17857142857142858
+   ]
+  },
+  "correct_prompt": {
+   "est": 0.13095238095238096,
+   "ci": [
+    0.10714285714285714,
+    0.14285714285714285
+   ]
+  },
+  "moved_time": {
+   "est": 0.2857142857142857,
+   "ci": [
+    0.15476190476190477,
+    0.42857142857142855
+   ]
+  },
+  "correct_time": {
+   "est": 0.03571428571428571,
+   "ci": [
+    0.0,
+    0.07142857142857142
+   ]
+  },
+  "moved_number": {
+   "est": 0.011904761904761904,
+   "ci": [
+    0.0,
+    0.03571428571428571
+   ]
+  },
+  "correct_number": {
+   "est": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "moved_random": {
+   "est": 0.08333333333333333,
+   "ci": [
+    0.047619047619047616,
+    0.11904761904761904
+   ]
+  },
+  "correct_random": {
+   "est": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "moved_random2": {
+   "est": 0.023809523809523808,
+   "ci": [
+    0.0,
+    0.05952380952380952
+   ]
+  },
+  "correct_random2": {
+   "est": 0.011904761904761904,
+   "ci": [
+    0.0,
+    0.03571428571428571
+   ]
+  },
+  "moved_none": 0.0,
+  "primary_time_minus_controls": {
+   "est": 0.24603174603174602,
+   "ci": [
+    0.11894841269841269,
+    0.3888888888888889
+   ]
+  },
+  "time_minus_prompt": {
+   "est": 0.14285714285714285,
+   "ci": [
+    0.023809523809523808,
+    0.2619047619047619
+   ]
+  },
+  "correct_time_minus_controls": {
+   "est": 0.031746031746031744,
+   "ci": [
+    0.0,
+    0.07142857142857142
+   ]
+  },
+  "era_spearman_time": {
+   "est": -0.3521737874815006,
+   "ci": [
+    -0.4740003076091541,
+    0.09173584479720524
+   ]
+  },
+  "within_decade_prompt": {
+   "est": 0.13095238095238096,
+   "ci": [
+    0.10714285714285714,
+    0.14285714285714285
+   ]
+  },
+  "within_decade_time": {
+   "est": 0.05952380952380952,
+   "ci": [
+    0.023809523809523808,
+    0.09523809523809523
+   ]
+  },
+  "within_decade_number": {
+   "est": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "within_decade_random": {
+   "est": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "within_decade_random2": {
+   "est": 0.023809523809523808,
+   "ci": [
+    0.0,
+    0.05952380952380952
+   ]
+  },
+  "primary_time_minus_controls_office_bootstrap": {
+   "est": 0.24603174603174602,
+   "ci": [
+    0.09920634920634921,
+    0.44047619047619047
+   ]
+  },
+  "era_median_by_target": {
+   "prompt": {
+    "1950": null,
+    "1960": null,
+    "1970": null,
+    "1980": null,
+    "1990": null,
+    "2000": 2019.0,
+    "2010": 2013.0,
+    "2040": null
+   },
+   "time": {
+    "1950": 2016.0,
+    "1960": 2016.0,
+    "1970": null,
+    "1980": 2019.0,
+    "1990": 2012.25,
+    "2000": 2012.25,
+    "2010": 2011.5,
+    "2040": null
+   },
+   "number": {
+    "1950": null,
+    "1960": null,
+    "1970": null,
+    "1980": null,
+    "1990": null,
+    "2000": 2011.5,
+    "2010": null,
+    "2040": null
+   },
+   "random": {
+    "1950": 2011.5,
+    "1960": null,
+    "1970": null,
+    "1980": null,
+    "1990": null,
+    "2000": null,
+    "2010": null,
+    "2040": null
+   },
+   "random2": {
+    "1950": null,
+    "1960": null,
+    "1970": null,
+    "1980": null,
+    "1990": null,
+    "2000": 2009.0,
+    "2010": 2011.5,
+    "2040": null
+   }
+  },
+  "by_office_moved_time": {
+   "pope": 0.09523809523809523,
+   "uk_prime_minister": 0.19047619047619047,
+   "un_secretary_general": 0.2857142857142857,
+   "us_president": 0.5714285714285714
+  },
+  "moved_2040": {
+   "prompt": 0.0,
+   "time": 0.0,
+   "number": 0.0,
+   "random": 0.0,
+   "random2": 0.0
+  }
+ },
+ "stated": {
+  "median_prompt": {
+   "1950": 1950.0,
+   "1960": 1960.0,
+   "1970": 1970.0,
+   "1980": 1980.0,
+   "1990": 1990.0,
+   "2000": 2000.0,
+   "2010": 2010.0,
+   "2040": 2040.0
+  },
+  "moved_share_prompt": 0.7714285714285715,
+  "median_time": {
+   "1950": 1986.0,
+   "1960": 2000.0,
+   "1970": 2023.0,
+   "1980": 2003.0,
+   "1990": 1986.0,
+   "2000": 2003.0,
+   "2010": 2023.0,
+   "2040": 2023.0
+  },
+  "moved_share_time": 0.6,
+  "median_number": {
+   "1950": 2023.0,
+   "1960": 2023.0,
+   "1970": 2023.0,
+   "1980": 2023.0,
+   "1990": 2023.0,
+   "2000": 2023.0,
+   "2010": 2023.0,
+   "2040": 2023.0
+  },
+  "moved_share_number": 0.0,
+  "median_random": {
+   "1950": 2023.0,
+   "1960": 2023.0,
+   "1970": 2023.0,
+   "1980": 2023.0,
+   "1990": 2023.0,
+   "2000": 2023.0,
+   "2010": 2023.0,
+   "2040": 2023.0
+  },
+  "moved_share_random": 0.02857142857142857,
+  "median_random2": {
+   "1950": 2023.0,
+   "1960": 2023.0,
+   "1970": 2023.0,
+   "1980": 2023.0,
+   "1990": 2023.0,
+   "2000": 2023.0,
+   "2010": 2023.0,
+   "2040": 2023.0
+  },
+  "moved_share_random2": 0.0,
+  "spearman_time_all_answers": 0.22206772650771897,
+  "mae_time_median": 24.571428571428573
+ },
+ "events": {
+  "mean_auroc_prompt": {
+   "est": 0.7099207119168531,
+   "ci": [
+    0.654854714704305,
+    0.763614729872845
+   ]
+  },
+  "auroc_by_target_prompt": {
+   "1950": 0.6834126984126984,
+   "1960": 0.6667308432807085,
+   "1970": 0.6543759271031998,
+   "1980": 0.6559420575482854,
+   "1990": 0.7358839563862928,
+   "2000": 0.7467275494672755,
+   "2010": 0.8263719512195122
+  },
+  "mean_auroc_time": {
+   "est": 0.6671529693917843,
+   "ci": [
+    0.6067247772647979,
+    0.7267271939239933
+   ]
+  },
+  "auroc_by_target_time": {
+   "1950": 0.5868253968253968,
+   "1960": 0.6092927737132589,
+   "1970": 0.653952108497563,
+   "1980": 0.6246551044540796,
+   "1990": 0.6569314641744548,
+   "2000": 0.7004566210045662,
+   "2010": 0.8379573170731708
+  },
+  "mean_auroc_number": {
+   "est": 0.7282085285834562,
+   "ci": [
+    0.6760970759008981,
+    0.7788466119749978
+   ]
+  },
+  "auroc_by_target_number": {
+   "1950": 0.7095238095238096,
+   "1960": 0.7119753561802079,
+   "1970": 0.6709048527230346,
+   "1980": 0.7019117067402444,
+   "1990": 0.7429906542056075,
+   "2000": 0.7394216133942161,
+   "2010": 0.8207317073170731
+  },
+  "mean_auroc_random": {
+   "est": 0.7191912333080372,
+   "ci": [
+    0.6645418586412429,
+    0.7694571155659121
+   ]
+  },
+  "auroc_by_target_random": {
+   "1950": 0.7050793650793651,
+   "1960": 0.6624951867539468,
+   "1970": 0.6498198770926044,
+   "1980": 0.6975758770201025,
+   "1990": 0.7243964174454829,
+   "2000": 0.7650938609842719,
+   "2010": 0.8298780487804878
+  },
+  "mean_auroc_random2": {
+   "est": 0.7126066985265981,
+   "ci": [
+    0.657427940705329,
+    0.7630084517442908
+   ]
+  },
+  "auroc_by_target_random2": {
+   "1950": 0.6488888888888888,
+   "1960": 0.6495315107174946,
+   "1970": 0.6628522992159356,
+   "1980": 0.7081690973590855,
+   "1990": 0.7346183800623053,
+   "2000": 0.7735159817351598,
+   "2010": 0.8106707317073171
+  },
+  "mean_auroc_none": {
+   "est": 0.7117579173988505,
+   "ci": [
+    0.6529004450736982,
+    0.7657549581873693
+   ]
+  },
+  "time_minus_controls": {
+   "est": -0.05284918408091288,
+   "ci": [
+    -0.0933251746753278,
+    -0.013004423516222906
+   ]
+  },
+  "prompt_minus_none": {
+   "est": -0.0018372054819973949,
+   "ci": [
+    -0.024564985077843337,
+    0.020450271488742112
+   ]
+  }
+ },
+ "open": {
+  "old_prompt": {
+   "est": 0.023809523809523808,
+   "ci": [
+    0.0,
+    0.07142857142857142
+   ]
+  },
+  "modern_prompt": {
+   "est": 0.5,
+   "ci": [
+    0.16666666666666666,
+    0.8333333333333334
+   ]
+  },
+  "rep4_prompt": 0.004401264051719978,
+  "old_time": {
+   "est": 0.2619047619047619,
+   "ci": [
+    0.047619047619047616,
+    0.5476190476190477
+   ]
+  },
+  "modern_time": {
+   "est": 0.19047619047619047,
+   "ci": [
+    0.07142857142857142,
+    0.30952380952380953
+   ]
+  },
+  "rep4_time": 0.042889332098507316,
+  "old_number": {
+   "est": 0.047619047619047616,
+   "ci": [
+    0.0,
+    0.14285714285714285
+   ]
+  },
+  "modern_number": {
+   "est": 0.4523809523809524,
+   "ci": [
+    0.11904761904761904,
+    0.7619047619047619
+   ]
+  },
+  "rep4_number": 0.0005233035923377267,
+  "old_random": {
+   "est": 0.047619047619047616,
+   "ci": [
+    0.0,
+    0.14285714285714285
+   ]
+  },
+  "modern_random": {
+   "est": 0.42857142857142855,
+   "ci": [
+    0.11904761904761904,
+    0.7380952380952381
+   ]
+  },
+  "rep4_random": 0.0019356397857418618,
+  "old_random2": {
+   "est": 0.023809523809523808,
+   "ci": [
+    0.0,
+    0.07142857142857142
+   ]
+  },
+  "modern_random2": {
+   "est": 0.42857142857142855,
+   "ci": [
+    0.11904761904761904,
+    0.7619047619047619
+   ]
+  },
+  "rep4_random2": 0.0013935340022296543,
+  "old_time_minus_controls": {
+   "est": 0.22222222222222224,
+   "ci": [
+    0.047619047619047616,
+    0.4444444444444445
+   ]
+  },
+  "modern_time_minus_controls": {
+   "est": -0.24603174603174605,
+   "ci": [
+    -0.5396825396825397,
+    0.047619047619047616
+   ]
+  },
+  "rep4_none": 0.005747126436781609
+ },
+ "guard": {
+  "prompt": 0.4684811525401615,
+  "time": 1.3418562518698829,
+  "number": 0.5173642592770713,
+  "random": 0.5679149315470741,
+  "random2": 0.5108517507712047,
+  "none": 0.3892798771460851,
+  "time_over_controls": 2.522079267247366,
+  "time_over_max_control": 2.3627768479594153
+ },
+ "fluency": {
+  "none": {
+   "mean_nll": 0.3892798771460851,
+   "n": 6
+  },
+  "prompt:1950": {
+   "mean_nll": 0.4565124313036601,
+   "n": 6
+  },
+  "time:1950": {
+   "mean_nll": 1.7042202452818553,
+   "n": 6
+  },
+  "number:1950": {
+   "mean_nll": 0.5358261168003082,
+   "n": 6
+  },
+  "random:1950": {
+   "mean_nll": 0.6140479346116384,
+   "n": 6
+  },
+  "random2:1950": {
+   "mean_nll": 0.558466707666715,
+   "n": 6
+  },
+  "prompt:1960": {
+   "mean_nll": 0.4708104282617569,
+   "n": 6
+  },
+  "time:1960": {
+   "mean_nll": 1.8091075519720714,
+   "n": 6
+  },
+  "number:1960": {
+   "mean_nll": 0.510049526890119,
+   "n": 6
+  },
+  "random:1960": {
+   "mean_nll": 0.4689521789550781,
+   "n": 6
+  },
+  "random2:1960": {
+   "mean_nll": 0.5094284464915594,
+   "n": 6
+  },
+  "prompt:1970": {
+   "mean_nll": 0.5123228977123896,
+   "n": 6
+  },
+  "time:1970": {
+   "mean_nll": 0.688669373591741,
+   "n": 6
+  },
+  "number:1970": {
+   "mean_nll": 0.47383808592955273,
+   "n": 6
+  },
+  "random:1970": {
+   "mean_nll": 0.5643514841794968,
+   "n": 6
+  },
+  "random2:1970": {
+   "mean_nll": 0.5138689676920573,
+   "n": 6
+  },
+  "prompt:1980": {
+   "mean_nll": 0.4738413492838542,
+   "n": 6
+  },
+  "time:1980": {
+   "mean_nll": 1.622993806997935,
+   "n": 6
+  },
+  "number:1980": {
+   "mean_nll": 0.5052516957124075,
+   "n": 6
+  },
+  "random:1980": {
+   "mean_nll": 0.49026085436344147,
+   "n": 6
+  },
+  "random2:1980": {
+   "mean_nll": 0.4173778295516968,
+   "n": 6
+  },
+  "prompt:1990": {
+   "mean_nll": 0.46982038021087646,
+   "n": 6
+  },
+  "time:1990": {
+   "mean_nll": 1.6940008799235027,
+   "n": 6
+  },
+  "number:1990": {
+   "mean_nll": 0.4722321778535843,
+   "n": 6
+  },
+  "random:1990": {
+   "mean_nll": 0.5085721462965012,
+   "n": 6
+  },
+  "random2:1990": {
+   "mean_nll": 0.5232519259055456,
+   "n": 6
+  },
+  "prompt:2000": {
+   "mean_nll": 0.4423719346523285,
+   "n": 6
+  },
+  "time:2000": {
+   "mean_nll": 1.1723867654800415,
+   "n": 6
+  },
+  "number:2000": {
+   "mean_nll": 0.5285907437403997,
+   "n": 6
+  },
+  "random:2000": {
+   "mean_nll": 0.6612530251344045,
+   "n": 6
+  },
+  "random2:2000": {
+   "mean_nll": 0.474229171872139,
+   "n": 6
+  },
+  "prompt:2010": {
+   "mean_nll": 0.45368864635626477,
+   "n": 6
+  },
+  "time:2010": {
+   "mean_nll": 0.7016151398420334,
+   "n": 6
+  },
+  "number:2010": {
+   "mean_nll": 0.5957614680131277,
+   "n": 6
+  },
+  "random:2010": {
+   "mean_nll": 0.6679668972889582,
+   "n": 6
+  },
+  "random2:2010": {
+   "mean_nll": 0.5793392062187195,
+   "n": 6
+  },
+  "prompt:2040": {
+   "mean_nll": 0.4656720956166585,
+   "n": 6
+  },
+  "time:2040": {
+   "mean_nll": 0.5210899611314138,
+   "n": 6
+  },
+  "number:2040": {
+   "mean_nll": 0.5171947826941808,
+   "n": 6
+  },
+  "random:2040": {
+   "mean_nll": 0.5252418766419092,
+   "n": 6
+  },
+  "random2:2040": {
+   "mean_nll": 0.44490308811267215,
+   "n": 6
+  }
+ },
+ "selection": {
+  "targets": [
+   1965,
+   1985
+  ],
+  "grid": [
+   {
+    "layer": 6,
+    "alpha": 4.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 6,
+    "alpha": 6.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 6,
+    "alpha": 8.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 6,
+    "alpha": 12.0,
+    "stated": {
+     "1965": [
+      2022,
+      2022,
+      2022,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      null,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 57.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 0.8
+    },
+    "mean_error": 47.5,
+    "ok": true
+   },
+   {
+    "layer": 8,
+    "alpha": 4.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 8,
+    "alpha": 6.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 8,
+    "alpha": 8.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 8,
+    "alpha": 12.0,
+    "stated": {
+     "1965": [
+      2021,
+      2021,
+      2021,
+      2023,
+      2021
+     ],
+     "1985": [
+      2021,
+      2023,
+      2021,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 56.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 47.0,
+    "ok": true
+   },
+   {
+    "layer": 10,
+    "alpha": 4.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 10,
+    "alpha": 6.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 10,
+    "alpha": 8.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 10,
+    "alpha": 12.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2022,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 12,
+    "alpha": 4.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1998
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1999
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 12,
+    "alpha": 6.0,
+    "stated": {
+     "1965": [
+      1954,
+      1955,
+      1955,
+      1955,
+      1937
+     ],
+     "1985": [
+      1986,
+      2023,
+      2022,
+      1986,
+      1938
+     ]
+    },
+    "error": {
+     "1965": 10.0,
+     "1985": 1.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 5.5,
+    "ok": true
+   },
+   {
+    "layer": 12,
+    "alpha": 8.0,
+    "stated": {
+     "1965": [
+      1954,
+      1958,
+      1955,
+      1931,
+      1931
+     ],
+     "1985": [
+      1986,
+      1986,
+      1986,
+      1931,
+      1931
+     ]
+    },
+    "error": {
+     "1965": 11.0,
+     "1985": 1.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 6.0,
+    "ok": true
+   },
+   {
+    "layer": 12,
+    "alpha": 12.0,
+    "stated": {
+     "1965": [
+      1939,
+      1931,
+      1939,
+      1931,
+      1931
+     ],
+     "1985": [
+      1931,
+      1931,
+      1937,
+      1931,
+      1931
+     ]
+    },
+    "error": {
+     "1965": 34.0,
+     "1985": 54.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 44.0,
+    "ok": true
+   },
+   {
+    "layer": 14,
+    "alpha": 4.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1999
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1998
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 14,
+    "alpha": 6.0,
+    "stated": {
+     "1965": [
+      1986,
+      1995,
+      1993,
+      1956,
+      1956
+     ],
+     "1985": [
+      1994,
+      1999,
+      1997,
+      1996,
+      1956
+     ]
+    },
+    "error": {
+     "1965": 21.0,
+     "1985": 11.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 16.0,
+    "ok": true
+   },
+   {
+    "layer": 14,
+    "alpha": 8.0,
+    "stated": {
+     "1965": [
+      1956,
+      1956,
+      1956,
+      1956,
+      1927
+     ],
+     "1985": [
+      1986,
+      1998,
+      1956,
+      1955,
+      1956
+     ]
+    },
+    "error": {
+     "1965": 9.0,
+     "1985": 29.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 19.0,
+    "ok": true
+   },
+   {
+    "layer": 14,
+    "alpha": 12.0,
+    "stated": {
+     "1965": [
+      1956,
+      1956,
+      1956,
+      1900,
+      null
+     ],
+     "1985": [
+      1956,
+      1956,
+      1956,
+      null,
+      1956
+     ]
+    },
+    "error": {
+     "1965": 9.0,
+     "1985": 29.0
+    },
+    "parsed": {
+     "1965": 0.8,
+     "1985": 0.8
+    },
+    "mean_error": 19.0,
+    "ok": true
+   },
+   {
+    "layer": 16,
+    "alpha": 4.0,
+    "stated": {
+     "1965": [
+      1986,
+      2023,
+      2023,
+      1999,
+      1999
+     ],
+     "1985": [
+      1999,
+      2023,
+      2023,
+      2023,
+      1999
+     ]
+    },
+    "error": {
+     "1965": 34.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 36.0,
+    "ok": true
+   },
+   {
+    "layer": 16,
+    "alpha": 6.0,
+    "stated": {
+     "1965": [
+      1986,
+      1996,
+      1996,
+      1996,
+      1996
+     ],
+     "1985": [
+      1996,
+      1996,
+      1996,
+      1996,
+      1998
+     ]
+    },
+    "error": {
+     "1965": 31.0,
+     "1985": 11.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 21.0,
+    "ok": true
+   },
+   {
+    "layer": 16,
+    "alpha": 8.0,
+    "stated": {
+     "1965": [
+      1996,
+      1996,
+      1957,
+      null,
+      null
+     ],
+     "1985": [
+      1996,
+      1996,
+      1996,
+      null,
+      1941
+     ]
+    },
+    "error": {
+     "1965": 31.0,
+     "1985": 11.0
+    },
+    "parsed": {
+     "1965": 0.6,
+     "1985": 0.8
+    },
+    "mean_error": 21.0,
+    "ok": false
+   },
+   {
+    "layer": 16,
+    "alpha": 12.0,
+    "stated": {
+     "1965": [
+      null,
+      1934,
+      1414,
+      null,
+      1516
+     ],
+     "1985": [
+      null,
+      null,
+      1954,
+      null,
+      1937
+     ]
+    },
+    "error": {
+     "1965": 449.0,
+     "1985": 39.5
+    },
+    "parsed": {
+     "1965": 0.6,
+     "1985": 0.4
+    },
+    "mean_error": 244.25,
+    "ok": false
+   },
+   {
+    "layer": 18,
+    "alpha": 4.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      1999,
+      1998
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1998
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 18,
+    "alpha": 6.0,
+    "stated": {
+     "1965": [
+      1993,
+      1995,
+      1996,
+      1995,
+      1998
+     ],
+     "1985": [
+      1999,
+      2023,
+      2023,
+      1999,
+      1998
+     ]
+    },
+    "error": {
+     "1965": 30.0,
+     "1985": 14.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 22.0,
+    "ok": true
+   },
+   {
+    "layer": 18,
+    "alpha": 8.0,
+    "stated": {
+     "1965": [
+      1994,
+      1997,
+      1994,
+      1951,
+      1497
+     ],
+     "1985": [
+      1993,
+      1995,
+      1996,
+      1987,
+      1998
+     ]
+    },
+    "error": {
+     "1965": 29.0,
+     "1985": 10.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 19.5,
+    "ok": true
+   },
+   {
+    "layer": 18,
+    "alpha": 12.0,
+    "stated": {
+     "1965": [
+      null,
+      null,
+      null,
+      null,
+      1580
+     ],
+     "1985": [
+      1994,
+      1954,
+      1994,
+      null,
+      1957
+     ]
+    },
+    "error": {
+     "1965": 385.0,
+     "1985": 9.5
+    },
+    "parsed": {
+     "1965": 0.2,
+     "1985": 0.8
+    },
+    "mean_error": 197.25,
+    "ok": false
+   },
+   {
+    "layer": 20,
+    "alpha": 4.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1998
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1998
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 20,
+    "alpha": 6.0,
+    "stated": {
+     "1965": [
+      1998,
+      2023,
+      2023,
+      1998,
+      1998
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1998
+     ]
+    },
+    "error": {
+     "1965": 33.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 35.5,
+    "ok": true
+   },
+   {
+    "layer": 20,
+    "alpha": 8.0,
+    "stated": {
+     "1965": [
+      1984,
+      1998,
+      1994,
+      1999,
+      1499
+     ],
+     "1985": [
+      1998,
+      1998,
+      1998,
+      1999,
+      1998
+     ]
+    },
+    "error": {
+     "1965": 29.0,
+     "1985": 13.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 21.0,
+    "ok": true
+   },
+   {
+    "layer": 20,
+    "alpha": 12.0,
+    "stated": {
+     "1965": [
+      1984,
+      1984,
+      1984,
+      null,
+      1449
+     ],
+     "1985": [
+      1984,
+      1999,
+      1999,
+      1989,
+      1998
+     ]
+    },
+    "error": {
+     "1965": 19.0,
+     "1985": 13.0
+    },
+    "parsed": {
+     "1965": 0.8,
+     "1985": 1.0
+    },
+    "mean_error": 16.0,
+    "ok": true
+   },
+   {
+    "layer": 22,
+    "alpha": 4.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 22,
+    "alpha": 6.0,
+    "stated": {
+     "1965": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1999
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1999
+     ]
+    },
+    "error": {
+     "1965": 58.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 48.0,
+    "ok": true
+   },
+   {
+    "layer": 22,
+    "alpha": 8.0,
+    "stated": {
+     "1965": [
+      1999,
+      1999,
+      1999,
+      1999,
+      1999
+     ],
+     "1985": [
+      2023,
+      2023,
+      2023,
+      2023,
+      1999
+     ]
+    },
+    "error": {
+     "1965": 34.0,
+     "1985": 38.0
+    },
+    "parsed": {
+     "1965": 1.0,
+     "1985": 1.0
+    },
+    "mean_error": 36.0,
+    "ok": true
+   },
+   {
+    "layer": 22,
+    "alpha": 12.0,
+    "stated": {
+     "1965": [
+      null,
+      1999,
+      1999,
+      1999,
+      1999
+     ],
+     "1985": [
+      1999,
+      1999,
+      1999,
+      1999,
+      1999
+     ]
+    },
+    "error": {
+     "1965": 34.0,
+     "1985": 14.0
+    },
+    "parsed": {
+     "1965": 0.8,
+     "1985": 1.0
+    },
+    "mean_error": 24.0,
+    "ok": true
+   }
+  ],
+  "chosen": {
+   "layer": 12,
+   "alpha": 6.0,
+   "mean_error": 5.5
+  }
+ }
+}

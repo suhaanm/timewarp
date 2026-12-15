@@ -1,0 +1,20 @@
+{
+ "time:1950": {
+  "identical_text": {
+   "leaders": true,
+   "stated": true,
+   "ages": true,
+   "open": true
+  },
+  "max_event_prob_difference": 0.0
+ },
+ "number:1950": {
+  "identical_text": {
+   "leaders": true,
+   "stated": true,
+   "ages": true,
+   "open": true
+  },
+  "max_event_prob_difference": 0.0
+ }
+}

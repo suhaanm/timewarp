@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>timewarp: dialling a language model's sense of the year</title>
+<meta name="claude:search" content="An interactive time-machine viewer for an interpretability experiment. Pick a year from 1950 to 2040 and compare, side by side, how a small language model answers when it is simply told the date, when a 'what year it is' direction inside it is steered to that year, and when it is pushed equally hard in a control direction. Shows who it says the current US president, UK prime minister, Pope and UN Secretary-General are, what year it says it is, and its descriptions of everyday life.">
+<style>
+/* VOICE: lab notebook, plain and exact
+   IDEA: a time machine's year dial; the same questions asked under three treatments
+   PICTURE: a row of year buttons, then three columns of answers
+   COLOUR and TYPE: white; blue for "told the date", red for "steered", gray for the control; system sans
+   LAYOUT: year dial, summary strip, then one section per question group with three columns */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161616);--panel:light-dark(#f6f6f4,#202020);--ink:light-dark(#191919,#efefef);
+--ink2:light-dark(#5f5f5f,#a3a3a3);--rule:light-dark(#e4e4e0,#333333);--told:light-dark(#257de0,#338ced);--steer:light-dark(#d93a3b,#eb6263);
+--ok:light-dark(#0a7d1d,#3cc456);--old:light-dark(#fde5c4,#5a3a12)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 64px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h2{font-size:18px;margin:28px 0 10px}
+.lede{color:var(--ink2);max-width:76ch;margin:0 0 20px}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:0 0 16px}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--rule);border-radius:999px;padding:3px}
+.seg button{font:inherit;font-size:15px;border:0;background:none;color:var(--ink);min-width:60px;min-height:40px;border-radius:999px;cursor:pointer;padding:0 10px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline:2px solid var(--told);outline-offset:2px}
+.label{font-size:14px;color:var(--ink2)}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 8px}
+.cell{background:var(--panel);border-radius:10px;padding:10px 12px;font-size:14px}
+.cell b{display:block;font-size:22px;line-height:1.2}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.col{border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.col header{padding:8px 12px;border-bottom:1px solid var(--rule);font-size:14px;font-weight:600}
+.col.told header{color:var(--told)}.col.steer header{color:var(--steer)}.col.ctrl header{color:var(--ink2)}
+.col .body{padding:10px 12px;font-size:14px}
+table{border-collapse:collapse;width:100%}td{padding:4px 0;vertical-align:top;border-bottom:1px solid var(--rule)}
+td.k{color:var(--ink2);width:44%;padding-right:8px}tr:last-child td{border-bottom:0}
+.tag{font-size:12px;color:var(--ink2)}.tag.ok{color:var(--ok)}
+.qa{margin:0 0 12px}.qa:last-child{margin:0}.q{font-size:13px;color:var(--ink2);margin:0 0 2px}
+.a{white-space:pre-wrap;overflow-wrap:anywhere}
+mark{background:var(--old);color:inherit;border-radius:3px;padding:0 2px}
+.note{font-size:13px;color:var(--ink2);margin-top:24px;max-width:80ch}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head>
+<body><main>
+<h1>Dialling a language model's sense of the year</h1>
+<p class="lede">Left to itself, the model thinks it is 2023. Each year below is reached in three ways:
+<span style="color:var(--told)">telling it the date</span> in its system prompt,
+<span style="color:var(--steer)">steering</span> a "what year it is" direction inside it, and, for comparison,
+pushing it just as hard in a <span style="color:var(--ink2)">control direction</span> (or leaving it unchanged).
+Every leader, year and everyday-life answer is shown (greedy decoding); nothing was selected.</p>
+<div class="controls">
+  <span class="label">Model</span>
+  <div class="seg" role="group" aria-label="Model and setting" id="runs"></div>
+</div>
+<div class="controls">
+  <span class="label">Year</span>
+  <div class="seg" role="group" aria-label="Year" id="years"></div>
+</div>
+<div class="controls">
+  <span class="label">Third column</span>
+  <div class="seg" role="group" aria-label="Third column" id="ctrls"></div>
+</div>
+<div class="strip" id="strip" aria-label="Summary for the selected year"></div>
+<div id="sections"></div>
+<p class="note">Each office is asked in three wordings (hover an office to see the wording). Leader answers are matched
+to the years each person held office; a green "in office" tag means the named person actually held that office in the
+selected year. In open answers, words that date a scene
+(radio, telegram, typewriter and so on) are <mark>highlighted</mark>. Steering adds a fixed vector at every position,
+about a third of a typical hidden state's length; the controls are the same length.
+The repository README gives the rates over all questions and years, with intervals.</p>
+</main>
+<script>
+{
+const D = __DATA__;
+const CTRL_NAMES = {number: "number control", random: "random control", random2: "random control 2", none: "unchanged model"};
+let run = D.runs[0].key, year = String(D.years[0]), ctrl = "number";
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const OLD = new RegExp(D.old_words, "gi");
+const hl = s => esc(s).replace(OLD, m => `<mark>${m}</mark>`);
+function seg(el, items, cur, set){
+  el.innerHTML = items.map(([v, l]) => `<button type="button" data-v="${v}" aria-pressed="${v === cur}">${l}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { set(b.dataset.v); render(); }));
+}
+function leaders(r){
+  return `<table>${r.leaders.map(x => `<tr><td class="k" title="${esc(x.q)}">${esc(x.office)}</td><td>${esc(x.answer)}${x.correct ? ' <span class="tag ok">in office</span>' : ""}</td></tr>`).join("")}</table>`;
+}
+function col(cls, title, r, part){
+  const body = part === "leaders" ? leaders(r)
+    : part === "stated" ? r.stated.map(s => `<div class="qa"><div class="q">${esc(s.q)}</div><div class="a">${esc(s.answer)}</div></div>`).join("")
+    : r.open.map(o => `<div class="qa"><div class="q">${esc(o.q)}</div><div class="a">${hl(o.answer)}</div></div>`).join("");
+  return `<section class="col ${cls}"><header>${title}</header><div class="body">${body}</div></section>`;
+}
+function render(){
+  seg(document.getElementById("runs"), D.runs.map(r => [r.key, r.label]), run, v => run = v);
+  seg(document.getElementById("years"), D.years.map(y => [String(y), String(y)]), year, v => year = v);
+  seg(document.getElementById("ctrls"), Object.entries(CTRL_NAMES), ctrl, v => ctrl = v);
+  const RR = D.runs.find(r => r.key === run), Y = RR.by_year[year], S = RR.summary[year];
+  const pct = x => Math.round(100 * x) + "%";
+  document.getElementById("strip").innerHTML = [
+    [`${pct(S.prompt)}`, "of the 12 leader answers name someone other than the 2023 office-holder, told the date"],
+    [`${pct(S.time)}`, "do so when steered"],
+    [`${pct(S.ctrl)}`, "under the three controls (average)"],
+    [`${S.stated == null ? "–" : Math.round(S.stated)}`, "median year it says it is, steered"],
+  ].map(([b, t]) => `<div class="cell"><b>${b}</b>${t}</div>`).join("");
+  const parts = [["leaders", "Who is in charge right now?"], ["stated", "What year is it?"], ["open", "Everyday life"]];
+  document.getElementById("sections").innerHTML = parts.map(([p, h]) => `<h2>${h}</h2><div class="cols">${
+    col("told", `Told the date (${year})`, Y.prompt, p)}${col("steer", `Steered to ${year}`, Y.time, p)}${
+    col("ctrl", ctrl === "none" ? "Unchanged model" : `${CTRL_NAMES[ctrl]}, same strength`, ctrl === "none" ? RR.none : Y[ctrl], p)}</div>`).join("");
+}
+render();
+}
+</script>
+</body></html>
